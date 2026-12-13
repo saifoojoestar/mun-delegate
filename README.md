@@ -5,6 +5,16 @@ A Codex skill for Model United Nations delegates. Research your assignment, comp
 
 ## Install
 
+With Node.js and npm installed, run this command to install MUN Delegate globally for Codex.
+
+```sh
+npx skills add saifoojoestar/mun-delegate --skill mun-delegate --agent codex -g -y
+```
+
+Start a new Codex conversation and type `$mun-delegate`.
+
+**Manual installation**
+
 Download [MUN-Delegate-Pack.zip](MUN-Delegate-Pack.zip). Extract the `mun-delegate` folder into `~/.codex/skills/` so the entry point is `~/.codex/skills/mun-delegate/SKILL.md`. Start a new Codex conversation.
 
 ## First session
@@ -34,5 +44,9 @@ Ask for a clean document and a separate guided copy. The guided PDF uses private
 Your choice of use regardless of AI being allowed or restricted in the conference
 
 ## Sources and licenses
+
+You can use MUN Delegate for any purpose, including commercially. When sharing the original training materials or adaptations, credit [@saifoojoestar](https://github.com/saifoojoestar), link to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. The Python scripts use the [MIT License](mun-delegate/scripts/LICENSE). Keep the copyright and license notice with copies or substantial portions.
+
+[Copy the suggested credit](mun-delegate/ATTRIBUTION.md) · [Full CC BY 4.0 license](LICENSE)
 
 See the [skill instructions](mun-delegate/SKILL.md), [Humanizer license](mun-delegate/references/humanizer-LICENSE.txt), [upstream materials](mun-delegate/references/upstream/) and [speaking coach sources](mun-delegate/references/communication/upstream/) for attribution and third-party licenses.
