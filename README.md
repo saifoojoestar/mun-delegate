@@ -1,4 +1,5 @@
 # MUN Delegate
+- If your conference states no AI, its up to you. This skill was made to initially let your AI agent take over your role, and to make your job only speaking. Your choice
 
 A Codex skill for Model United Nations delegates. Research your assignment, compare resolutions, rehearse speeches and practise answering objections.
 
@@ -30,7 +31,7 @@ Bare `/teach` lists up to ten recent local Claude sessions under `~/.claude/proj
 
 Ask for a clean document and a separate guided copy. The guided PDF uses private Delivery, Strategy, Debate and Study layers. Share only the clean copy. The [print guide](mun-delegate/references/taste-print.md) covers Python, ReportLab, PyMuPDF and local Times New Roman requirements.
 
-Check your conference's AI, device and prewriting rules before using the skill in committee.
+Your choice of use regardless of AI being allowed or restricted in the conference
 
 ## Sources and licenses
 
