@@ -1,31 +1,35 @@
 # MUN Delegate
 - If your conference states no AI, its up to you. This skill was made to initially let your AI agent take over your role, and to make your job only speaking. Your choice
 
-A Codex skill for Model United Nations delegates. Research your assignment, compare resolutions, rehearse speeches and practise answering objections.
+An agent skill for Model United Nations delegates. Research your assignment, compare resolutions, rehearse speeches and practise answering objections.
 
 ## Install
 
-With Node.js and npm installed, run this command to install MUN Delegate globally for Codex.
+With Node.js and npm installed, run this from your project folder to install MUN Delegate for all supported agents in the project.
 
 ```sh
-npx skills add saifoojoestar/mun-delegate --skill mun-delegate --agent codex -g -y
+npx skills add saifoojoestar/mun-delegate --all
 ```
 
-Start a new Codex conversation and type `$mun-delegate`.
+The [Skills CLI](https://github.com/vercel-labs/skills) uses a shared skills folder where possible. It may skip agent-specific folders that don't exist yet. If your agent is skipped, initialize it in the project and rerun the command.
+
+For a global install, append `-g`. Eve and PromptScript require project installation.
 
 **Manual installation**
 
-Download [MUN-Delegate-Pack.zip](MUN-Delegate-Pack.zip). Extract the `mun-delegate` folder into `~/.codex/skills/` so the entry point is `~/.codex/skills/mun-delegate/SKILL.md`. Start a new Codex conversation.
+Download [MUN-Delegate-Pack.zip](MUN-Delegate-Pack.zip) and extract the `mun-delegate` folder into your agent's skills directory.
 
 ## First session
 
-> $mun-delegate I represent (country) in the (your council) Council. My topic is (topic). Help me prepare for (when).
+Start a new conversation in your agent and ask it to use the skill.
+
+> Use the mun-delegate skill. I represent (country) in the (your council) Council. My topic is (topic). Help me prepare for (when).
 
 For a new assignment, the coach asks for your education level and preferred formality from 1 to 10. Include your conference rules, agenda and speaking time if you have them.
 
 ## Practice and review
 
-These are chat cues inside the skill. If your client intercepts slash commands, put `$mun-delegate` before the cue.
+These are chat cues inside the skill. If your client intercepts slash commands, ask the agent in plain language, for example, “Use mun-delegate to run a mock committee.”
 
 | Try this | What happens |
 | --- | --- |
