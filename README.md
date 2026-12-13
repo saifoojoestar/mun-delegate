@@ -8,7 +8,7 @@ Download [MUN-Delegate-Pack.zip](MUN-Delegate-Pack.zip). Extract the `mun-delega
 
 ## First session
 
-> $mun-delegate I represent Kuwait in the UN Human Rights Council. My topic is refugee protection. Help me prepare for tomorrow.
+> $mun-delegate I represent (country) in the (your council) Council. My topic is (topic). Help me prepare for (when).
 
 For a new assignment, the coach asks for your education level and preferred formality from 1 to 10. Include your conference rules, agenda and speaking time if you have them.
 
