@@ -1,0 +1,37 @@
+# MUN Delegate
+
+A Codex skill for Model United Nations delegates. Research your assignment, compare resolutions, rehearse speeches and practise answering objections.
+
+## Install
+
+Download [MUN-Delegate-Pack.zip](MUN-Delegate-Pack.zip). Extract the `mun-delegate` folder into `~/.codex/skills/` so the entry point is `~/.codex/skills/mun-delegate/SKILL.md`. Start a new Codex conversation.
+
+## First session
+
+> $mun-delegate I represent Kuwait in the UN Human Rights Council. My topic is refugee protection. Help me prepare for tomorrow.
+
+For a new assignment, the coach asks for your education level and preferred formality from 1 to 10. Include your conference rules, agenda and speaking time if you have them.
+
+## Practice and review
+
+These are chat cues inside the skill. If your client intercepts slash commands, put `$mun-delegate` before the cue.
+
+| Try this | What happens |
+| --- | --- |
+| `/practice overnight` | Rehearse for the time you have available. |
+| `/practice mock` | Face a simulated committee, then review your performance. |
+| `/quickfire Who would fund this proposal?` | Get a short response for the floor. Use `/quickfire off` to exit. |
+| `/teach notes.md` | Review a Markdown file one question at a time. JSONL files also work. |
+| `/teach transport --student Dana` | Find a matching Claude session and guide another learner. |
+
+Bare `/teach` lists up to ten recent local Claude sessions under `~/.claude/projects/`. Supply a file directly to skip session search. Teaching checklists go in `sessions/teaching/` under the current project. In a Git project with an intended upstream, the skill can commit and push the initial checklist. Say **keep this checklist local** to prevent publication. Progress updates are saved locally.
+
+## Printing
+
+Ask for a clean document and a separate guided copy. The guided PDF uses private Delivery, Strategy, Debate and Study layers. Share only the clean copy. The [print guide](mun-delegate/references/taste-print.md) covers Python, ReportLab, PyMuPDF and local Times New Roman requirements.
+
+Check your conference's AI, device and prewriting rules before using the skill in committee.
+
+## Sources and licenses
+
+See the [skill instructions](mun-delegate/SKILL.md), [Humanizer license](mun-delegate/references/humanizer-LICENSE.txt), [upstream materials](mun-delegate/references/upstream/) and [speaking coach sources](mun-delegate/references/communication/upstream/) for attribution and third-party licenses.

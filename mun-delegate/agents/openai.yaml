@@ -1,0 +1,4 @@
+interface:
+  display_name: "MUN Delegate"
+  short_description: "Review sessions with /teach, practise MUN and use Quickfire"
+  default_prompt: "Use $mun-delegate to ask my education level and professionalism rating, then plan the strongest feasible resolution for my assignment."

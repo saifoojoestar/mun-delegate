@@ -1,0 +1,36 @@
+[
+  {
+    "fields": [
+      ["FORUM", "Education Council"],
+      ["QUESTION OF", "Access to school transport in rural communities"],
+      ["SUBMITTED BY", "Coastland"],
+      ["CO-SUBMITTERS", "Hillford, Northmere"]
+    ],
+    "body": "THE EDUCATION COUNCIL,",
+    "clauses": [
+      ["pre", "Recognizing", "that the distance between a child’s home and the nearest school can prevent regular attendance where public transport is unavailable,"],
+      ["pre", "Concerned", "that withdrawing a school bus service during the term may leave pupils without a reliable way to reach school,"],
+      ["pre", "Taking into account", "the higher cost per passenger of serving small and remote communities,"],
+      ["1.", "Recommends", "that participating school districts select routes for a one-term pilot according to the following criteria:"],
+      ["a.", "", "the time pupils spend travelling to school each day,"],
+      ["b.", "", "the availability of safe and accessible alternatives to the proposed service;"],
+      ["2.", "Encourages", "districts to publish the proposed routes and invite families to identify missing stops before the routes are approved;"],
+      ["3.", "Calls upon", "participating districts to secure funding for the full school term before opening enrolment on any route, including provision for fuel, drivers’ wages and vehicle maintenance;"],
+      ["4.", "Urges", "districts facing a shortfall to defer the addition of new routes while maintaining service for pupils already enrolled;"],
+      ["5.", "Invites", "participating schools to compare attendance and average travel times before and during the pilot and to publish the results in aggregate form at the end of the term;"],
+      ["6.", "Requests", "that the Council review these findings with representatives of rural communities before recommending an extension of the pilot."]
+    ],
+    "guides": [
+      [0, "think", "Which pupils have no other way to get to school?"],
+      [2, "remember", "", "higher cost per passenger"],
+      [3, "ask", "Would a cost cap rule out the most remote villages?"],
+      [4, "say", "", "the time pupils spend travelling to school"],
+      [6, "negotiate", ""],
+      [7, "defend", "Fund the full term."],
+      [7, "emphasize", "", "full school term"],
+      [8, "challenge", "“We can defer new routes and keep existing ones.”"],
+      [9, "evidence", "[1] Compare the travel times in 1(a)."],
+      [10, "fallback", "Offer another term if results are unclear."]
+    ]
+  }
+]
