@@ -1,6 +1,6 @@
 # Prepare a defensible position
 
-Apply the [web research rule](../SKILL.md#web-research-rule-for-every-mode) before searching. Use only .org, .gov and .int hosts. For governments with other domain endings, look for their statements in UN records or eligible mission sites.
+Apply the [web research rule](../SKILL.md#web-research-rule-for-every-mode) before searching. Use only .org, .gov, .int and gov.CC hosts such as e.gov.kw and www.gov.uk. For governments with other domain endings, look for their statements in UN records or eligible mission sites.
 
 ## Research in order of decision value
 
