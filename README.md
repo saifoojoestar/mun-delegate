@@ -27,6 +27,10 @@ Start a new conversation in your agent and ask it to use the skill.
 
 For a new assignment, the coach asks for your education level and preferred formality from 1 to 10. Include your conference rules, agenda and speaking time if you have them.
 
+## Research sources
+
+MUN Delegate limits web research to **.org, .gov and .int**. This excludes country-specific endings such as .gov.kw and .gov.uk. For those governments, the skill looks for official statements in UN records and flags claims it cannot verify.
+
 ## Practice and review
 
 These are chat cues inside the skill. If your client intercepts slash commands, ask the agent in plain language, for example, “Use mun-delegate to run a mock committee.”

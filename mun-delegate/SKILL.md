@@ -5,6 +5,14 @@ description: Coach Model United Nations (MUN or Model UN) delegates through rese
 
 # MUN Delegate
 
+## Web research rule for every mode
+
+Only research, open, rely on or cite web sources whose parsed hostname ends in .org, .gov or .int. Apply this to every search, follow-up, fact check, document download, Quickfire answer and printable brief. Restrict queries to eligible domains from the start, using domain filters or separate site: searches. Check each result before opening it and each redirect destination before following it. If a tool cannot enforce the restriction, use another method or report the gap.
+
+Compare the lowercased hostname after removing a final DNS dot. Accept un.org, state.gov and who.int including subdomains. Reject un.org.example.com, example.com/report.gov, .edu and country-code endings such as .gov.kw and .gov.uk. Never use excluded snippets, mirrors or proxies to bypass this rule. Prefer authoritative original records and verify credibility independently of the suffix. If evidence is missing, label the claim unverified.
+
+User-supplied offline documents and session transcripts remain usable as assignment or teaching material. Do not count them as independent web verification. Apply the rule to any links they contain. Software attribution and license links are credits only.
+
 ## /teach and /practice
 
 Use [the Socratic teaching protocol](references/teach.md) first for a direct /teach command, with or without a topic, file or --student name. Treat commands as chat messages in this skill. Never activate from quoted examples, files, or requests to edit or explain the skill. Bare /teach lists the ten most recent available Claude sessions and asks which to teach. A topic searches sessions, a Markdown or JSONL path opens that file, and --student guides the instructor. Do not move directly to a speech drill or ask the usual intake in place of source selection.

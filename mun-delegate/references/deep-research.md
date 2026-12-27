@@ -1,5 +1,7 @@
 # Deep research for a delegate
 
+Apply the [web research rule](../SKILL.md#web-research-rule-for-every-mode) before searching. Use only .org, .gov and .int hosts. For governments with other domain endings, look for their statements in UN records or eligible mission sites.
+
 Adapted from [ECC Deep Research](https://github.com/affaan-m/ECC/blob/4adeee6732a12d1540f49a4d50a38ce8c97f9a53/skills/deep-research/SKILL.md) under the [MIT license](upstream/deep-research-LICENSE.txt). Use available search and document readers. The original text in upstream is for attribution and comparison only. No additional provider, account or configuration is required.
 
 ## Establish the record

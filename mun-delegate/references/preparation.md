@@ -1,5 +1,7 @@
 # Prepare a defensible position
 
+Apply the [web research rule](../SKILL.md#web-research-rule-for-every-mode) before searching. Use only .org, .gov and .int hosts. For governments with other domain endings, look for their statements in UN records or eligible mission sites.
+
 ## Research in order of decision value
 
 Read the assignment and topic guide for scope, deadlines, questions to address, citation style and simulation cutoff. Check committee jurisdiction and prior action. Identify affected communities, causal drivers, existing responses, measured results and the gap an international decision could address.
