@@ -10,6 +10,14 @@
 6. Test the leader against the strongest objection and a plausible adverse development such as a donor withdrawing, an implementation delay, a minority being excluded or a pivotal bloc defecting. Name a switch point. With deep uncertainty prefer a reversible step that protects the core objective and produces information before expansion.
 7. Deliver the preferred package, minimum acceptable deal, exact concession to offer for a specific commitment, first delegation to approach and backup. If nothing clears the constraints, identify the smallest repair, then recommend a permitted procedural or voting alternative. Explain the consequences of abstention versus opposition under the actual rules.
 
+## Sources at the end
+
+For every resolution, include a final Sources section after the last operative clause. Give descriptive titles as clickable links to the specific documents or pages actually used, including the issuing body and date where available. Choose relevant authoritative sources that support the factual premises, country position or existing initiatives. Apply the skill's approved-domain rule to every researched URL and redirect. Do not present proposed actions or hypothetical examples as established facts. Do not fabricate sources, claim to have verified a document you could not access, or use a source merely to fill the list.
+
+For DOCX and PDF, create real hyperlinks with readable link text. For Markdown or chat, use Markdown hyperlinks. Put the section after the resolution, outside the numbered clauses. Follow the conference's explicit source and formatting requirements. If the conference forbids an appended list, make the submission compliant and give the delegate a separate source sheet with clickable links. Explain the exception. If reliable eligible sources cannot be verified, clearly mark the gap as unverified and do not fabricate a link. If it is a fictional or source-free exercise, state that no external sources were used rather than inventing any.
+
+Check each destination, title and relevance. Verify links survive in the final PDF or DOCX and remain usable. Do not delete a source section during styling or export.
+
 ## Turn a deal into text
 
 Follow the supplied template for headers, sponsors, signatories, punctuation, numbering and length. Check whether signatures indicate discussion or endorsement. Keep the working paper, introduced draft and adopted text distinct.

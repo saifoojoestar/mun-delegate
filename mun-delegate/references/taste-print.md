@@ -1,6 +1,6 @@
 # Conference documents with optional study overlays
 
-Follow the event's latest sample, rules and permissions first. Inspect a reference page before typesetting. Use the format for the document type. Leave out decorative headers, footers, stripes, cards, oversized titles, running labels, automatic page counters and ruled notes areas. Retain required conference fields. Use black text on white paper. Keep citations and disclosure statements where the event requires them. Keep private research and negotiation notes out of submissions.
+Follow the event's latest sample, rules and permissions first. Inspect a reference page before typesetting. Use the format for the document type. Leave out decorative headers, footers, stripes, cards, oversized titles, running labels, automatic page counters and ruled notes areas. Retain required conference fields. Use black text on white paper. Add the required clickable Sources section after each draft resolution, following [resolution source requirements](resolutions.md#sources-at-the-end). Keep citations and disclosure statements where the event requires them. Keep private research and negotiation notes out of submissions.
 
 ## Choose the base document
 
@@ -27,8 +27,8 @@ Use [the fictional example](../assets/brief.json) as a schema. Replace every exa
 
     uv run --with reportlab --with 'pymupdf>=1.24.4' python scripts/brief.py input.json clean.pdf --guided study.pdf
 
-Omit --guided for clean output only. A4 is the default, with --letter available. Requires local Times New Roman regular, bold and italic TTF files. Set MUN_FONT_DIR if necessary. Fonts are not bundled. If unavailable, use the conference template in a compatible editor and disclose any substitution. Respect explicit file format requests.
+The renderer creates the base text and guides only. Append the required source section using a document or PDF tool that creates live hyperlinks, and append it to both clean and guided copies. Confirm the destinations in each output. Omit --guided for clean output only. A4 is the default, with --letter available. Requires local Times New Roman regular, bold and italic TTF files. Set MUN_FONT_DIR if necessary. Fonts are not bundled. If unavailable, use the conference template in a compatible editor and disclose any substitution. Respect explicit file format requests.
 
-Render and inspect each page. Check margins, spacing, fonts, underlining, arrow targets and legibility in grayscale. Confirm no guide text in the clean PDF. Shorten crowded notes or split between clauses. Prepare print files without sending them to a printer.
+Render and inspect each page. Check margins, spacing, fonts, underlining, arrow targets and legibility in grayscale. Confirm no guide text in the clean PDF and check that each source hyperlink points to its intended destination. Shorten crowded notes or split between clauses. Prepare print files without sending them to a printer.
 
 Print adaptation of [Leonxlnx Taste](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/SKILL.md), [MIT license](upstream/taste-LICENSE.txt). Apply consistent alignment, plain writing and rendered review. The conference model governs typography. Website hooks are outside this workflow.

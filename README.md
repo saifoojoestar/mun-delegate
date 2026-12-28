@@ -29,6 +29,9 @@ For a new assignment, the coach asks for your education level and preferred form
 
 ## Research sources
 
+Draft resolutions include a Sources section with clickable links. If a conference prohibits it, the skill prepares a separate source sheet and keeps the submission within the conference format.
+
+
 MUN Delegate accepts .org, .gov, .int and government domains ending in .gov followed by a registered two-letter country code. Examples include [Kuwait Government Online](https://e.gov.kw/) and [GOV.UK](https://www.gov.uk/). The [URL checker](mun-delegate/scripts/check_source.py) uses a bundled list of two-letter domains from [IANA](https://data.iana.org/TLD/tlds-alpha-by-domain.txt). Check the publisher and evidence separately.
 
 ## Practice and review

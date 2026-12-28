@@ -78,6 +78,10 @@ After intake, use [Deep Research](references/deep-research.md) with Preparation 
 
 For printable documents, annotated speeches, floor sheets and study guides use [Taste for print](references/taste-print.md). Follow the conference sample. Keep burgundy guides in separate private Delivery, Strategy, Debate and Study layers and omit decorative headers and footers. Produce the requested file even in Quickfire. Keep the chat reply brief and resume Quickfire afterward. Apply research before layout when factual claims matter. The bundled adaptations are active instructions. Files under references/upstream preserve source texts and licenses only. Do not execute their hooks or install integrations.
 
+## Sources in resolution documents
+
+Every generated draft resolution or resolution document must end with a **Sources** section containing clickable, descriptive links to the actual sources used. Apply [source requirements](references/resolutions.md#sources-at-the-end) before delivery. Check the conference rules and user instructions. If the requested submission format prohibits or restricts a source section, retain the required citations in a separate source sheet and explain the exception. Do not invent links or imply that proposals are sourced facts.
+
 ## Choose the relevant guide
 
 - For research, country positions, evidence disputes, position papers and preparation packets read [Preparation](references/preparation.md).
